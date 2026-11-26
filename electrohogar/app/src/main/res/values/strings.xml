@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">electrohogar</string>
+
+    <string name="login_titulo">ElectroHogar</string>
+    <string name="login_subtitulo">Ventas y administración de electrodomésticos</string>
+    <string name="hint_usuario">Usuario</string>
+    <string name="hint_contrasena">Contraseña</string>
+    <string name="btn_ingresar">Ingresar</string>
+
+    <string name="menu_titulo">Menú principal</string>
+    <string name="menu_sesion">Sesión: %1$s</string>
+    <string name="rol_administrador">Administrador</string>
+    <string name="rol_vendedor">Vendedor</string>
+    <string name="btn_menu_productos">Registro de productos</string>
+    <string name="btn_menu_inventario">Consultar inventario</string>
+    <string name="btn_menu_venta">Realizar venta</string>
+    <string name="btn_menu_historial">Historial de ventas</string>
+    <string name="btn_cerrar_sesion">Cerrar sesión</string>
+
+    <string name="productos_titulo">Registro de productos</string>
+    <string name="hint_codigo">Código del producto</string>
+    <string name="hint_nombre">Nombre del producto</string>
+    <string name="hint_marca">Marca</string>
+    <string name="hint_precio">Precio</string>
+    <string name="hint_cantidad">Cantidad disponible</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_buscar">Buscar por código</string>
+    <string name="btn_modificar">Modificar</string>
+    <string name="btn_eliminar">Eliminar</string>
+
+    <string name="venta_titulo">Realizar venta</string>
+    <string name="hint_cantidad_comprar">Cantidad a comprar</string>
+    <string name="btn_buscar_producto">Buscar producto</string>
+    <string name="btn_calcular">Calcular</string>
+    <string name="btn_vender">Vender</string>
+    <string name="venta_detalle_producto">Producto: %1$s
+Descripción: %2$s
+Categoría: %3$s
+Marca: %4$s
+Precio: %5$s
+Disponibles: %6$d
+Descuento de la categoría: %7$d%%</string>
+    <string name="venta_resultado">Subtotal: %1$s
+Descuento (%2$d%%): %3$s
+Valor con descuento: %4$s
+IVA (%5$d%%): %6$s
+Total a pagar: %7$s</string>
+    <string name="venta_factura">Venta registrada
+Factura No. %1$d
+Cliente: %2$s (Doc. %3$s)
+Subtotal: %4$s
+Descuento (%5$d%%): %6$s
+IVA (%7$d%%): %8$s
+Total pagado: %9$s</string>
+
+    <string name="inventario_titulo">Inventario</string>
+    <string name="historial_titulo">Historial de ventas</string>
+    <string name="lista_vacia_productos">No hay productos registrados</string>
+    <string name="lista_vacia_ventas">Todavía no hay ventas</string>
+    <string name="item_producto">Código: %1$s
+Nombre: %2$s
+Descripción: %3$s
+Categoría: %4$s
+Marca: %5$s
+Precio: %6$s
+Cantidad: %7$d</string>
+    <string name="item_venta">Factura: %1$d
+Fecha: %2$s
+Cliente: %3$s (Doc. %4$s)
+Producto: %5$s (%6$s)
+Cantidad: %7$d
+Precio unitario: %8$s
+Subtotal: %9$s
+Descuento (%10$d%%): %11$s
+IVA (%12$d%%): %13$s
+Total pagado: %14$s</string>
+
+    <string name="msg_campos_vacios">Complete todos los campos</string>
+    <string name="msg_credenciales">Usuario o contraseña incorrectos</string>
+    <string name="msg_codigo_vacio">Ingrese el código del producto</string>
+    <string name="msg_producto_guardado">Producto registrado</string>
+    <string name="msg_codigo_duplicado">Ya existe un producto con ese código</string>
+    <string name="msg_producto_modificado">Producto modificado</string>
+    <string name="msg_producto_eliminado">Producto eliminado</string>
+    <string name="msg_producto_no_existe">No existe un producto con ese código</string>
+    <string name="msg_valores_invalidos">Precio o cantidad no válidos</string>
+    <string name="msg_sin_unidades">No hay unidades disponibles de este producto</string>
+    <string name="msg_cantidad_cero">La cantidad debe ser mayor a cero</string>
+    <string name="msg_stock_insuficiente">Solo hay %1$d unidades disponibles</string>
+    <string name="msg_venta_registrada">Venta registrada correctamente</string>
+    <string name="hint_descripcion">Describa el producto</string>
+    <string name="hint_cliente">Describa el cliente (nombre completo)</string>
+    <string name="hint_documento">Documento del cliente</string>
+    <string name="label_categoria">Categoría</string>
+    <string name="label_marca">Marca</string>
+    <string name="label_producto">Producto</string>
+
+    <string name="msg_precio_invalido">El precio debe ser mayor a cero</string>
+    <string name="msg_cantidad_invalida">La cantidad no puede ser negativa</string>
+    <string name="msg_cliente_vacio">Ingrese el nombre y el documento del cliente</string>
+    <string name="msg_sin_productos">No hay productos registrados</string>
+</resources>

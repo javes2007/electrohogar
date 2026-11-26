@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TituloPantalla">
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/naranja_oscuro</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Subtitulo">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/pista</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Campo">
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textColorHint">@color/pista</item>
+        <item name="android:backgroundTint">@color/naranja</item>
+    </style>
+
+    <style name="Boton">
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">@color/naranja</item>
+    </style>
+
+    <style name="Resultado">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/texto</item>
+    </style>
+</resources>
